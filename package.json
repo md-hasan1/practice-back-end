@@ -40,7 +40,7 @@
     "aws": "^0.0.3-2",
     "aws-sdk": "^2.1692.0",
     "axios": "^1.8.1",
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "bullmq": "^5.66.2",
     "cloudinary": "^2.3.1",
     "cookie-parser": "^1.4.6",
